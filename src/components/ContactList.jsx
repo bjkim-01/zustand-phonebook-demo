@@ -69,9 +69,9 @@ const ContactList = () => {
         </div>
 
         <div style={{ display: "flex", gap: "6px" }}>
-          <Button variant="outlined" disabled={selectedCard.length === 0}>
+          {/* <Button variant="outlined" disabled={selectedCard.length === 0}>
             엑셀로 다운로드
-          </Button>
+          </Button> */}
           <Button
             variant="contained"
             color="error"
