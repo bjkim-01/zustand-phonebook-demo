@@ -1,0 +1,48 @@
+.contact-list-card {
+  background-color: #e7e7e7;
+  border-radius: 10px;
+  padding: 15px 40px;
+  margin-top: 10px;
+  display: flex;
+  /* justify-content: space-between; */
+  /* align-items: center; */
+  align-items: first baseline;
+  cursor: pointer;
+
+  gap: 20px;
+  border: 1px solid #ddd;
+  margin: 5px 0;
+}
+
+.contact-list-card:hover {
+  background-color: aliceblue;
+}
+
+.contact-list-card.selected {
+  background-color: #e8f4ff;
+  border: 2px solid #2196f3;
+}
+
+.contact-list-card p {
+  color: gray;
+  font-weight: 300;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 20px;
+}
+
+.contact-list-card div {
+  display: flex;
+  /* align-items: center; */
+  gap: 10px;
+}
+
+.excel-download-div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
